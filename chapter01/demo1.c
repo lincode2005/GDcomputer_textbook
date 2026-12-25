@@ -2,6 +2,6 @@
 
 int main()
 {
-    printf("debug\n");
+    printf("welcome Team\n");
     return 0;
 }
